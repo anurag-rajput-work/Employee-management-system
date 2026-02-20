@@ -1,16 +1,107 @@
-# React + Vite
+# 👨‍💼 Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Employee Management System built using **React.js** with data
+persistence handled through the **LocalStorage API**.
 
-Currently, two official plugins are available:
+This project demonstrates frontend CRUD operations, component-based
+architecture, and client-side state management without a backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+------------------------------------------------------------------------
 
-## React Compiler
+## 📌 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This application allows users to:
 
-## Expanding the ESLint configuration
+-   Add new employees\
+-   View employee list\
+-   Edit employee details\
+-   Delete employees\
+-   Persist data using browser LocalStorage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+All data is stored in the browser and remains available after refreshing
+the page.
+
+------------------------------------------------------------------------
+
+## 🛠 Tech Stack
+
+-   React.js\
+-   JavaScript (ES6+)\
+-   Vite\
+-   Tailwind CSS\
+-   LocalStorage API
+
+------------------------------------------------------------------------
+
+## 📂 Project Structure
+
+    Employee-management-system/
+    │
+    ├── public/
+    ├── src/
+    │   ├── components/
+    │   ├── App.jsx
+    │   ├── main.jsx
+    │   └── index.css
+    │
+    ├── index.html
+    ├── package.json
+    ├── vite.config.js
+    └── README.md
+
+------------------------------------------------------------------------
+
+## ⚙️ Installation & Setup
+
+### Clone the repository
+
+    git clone https://github.com/anurag-rajput-work/Employee-management-system.git
+    cd Employee-management-system
+
+### Install dependencies
+
+    npm install
+
+### Run development server
+
+    npm run dev
+
+Open in browser:
+
+    http://localhost:5173
+
+------------------------------------------------------------------------
+
+## 🧠 How Data Persistence Works
+
+-   Employee data is saved using `localStorage`
+-   Data remains available after page refresh
+-   No backend or database is used
+-   Clearing browser storage will remove all saved employees
+
+------------------------------------------------------------------------
+
+## ✨ Features
+
+-   Full CRUD functionality\
+-   React Hooks for state management\
+-   Component-based structure\
+-   Client-side data persistence\
+-   Clean UI
+
+------------------------------------------------------------------------
+
+## 🚀 Future Improvements
+
+-   Add backend integration (Node.js / Django)\
+-   Add authentication (JWT)\
+-   Connect to real database (MongoDB / PostgreSQL)\
+-   Add search & pagination\
+-   Deploy application
+
+------------------------------------------------------------------------
+
+## 👨‍💻 Author
+
+**Anurag Rajput**\
+GitHub: https://github.com/anurag-rajput-work

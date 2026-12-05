@@ -6,13 +6,13 @@ import Tasklist from '../Tasklist/TaskList'
 function EmployeeDashboard() {
   return (
     <>
-    <div className="min-h-screen bg-black">
+    <div className="min-h-screen bg-[#020202]">
         <Header />
         <TaskStats />
         <Tasklist />
     </div>
     </>
-    
+
   )
 }
 
